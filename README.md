@@ -119,12 +119,12 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=vugn&theme=dark&hide_border=false&include_all_commits=true&count_private=true" width="49%" />
-  <img src="https://nirzak-streak-stats.vercel.app/?user=vugn&theme=dark&hide_border=false" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=vugn&theme=dark&hide_border=false" width="49%" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vugn&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" width="49%" />
-  <img src="https://github-contributor-stats.vercel.app/api?username=vugn&limit=5&theme=dark&combine_all_yearly_contributions=true" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vugn&theme=github_dark&utcOffset=8" width="49%" />
 </p>
 
 
