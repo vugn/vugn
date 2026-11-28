@@ -1,13 +1,13 @@
 <h1 align="center">Hi there, I'm Gusti Randa <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand%20Light%20Skin%20Tone.png" alt="Waving Hand" width="30" height="30" /></h1>
 
 <p align="center">
-  🚀 Full Stack Engineer • 💙 Flutter & Web Enthusiast • 🌏 Currently Working at <strong>OZ Lifestyle Pty LTD</strong>
+  🚀 Full Stack Engineer • 💙 Flutter & Web Enthusiast • 🌏 Currently Working at <strong>PT CODEVISION TEKNOLOGI ADIDAYA</strong>
 </p>
 
 <br/>
 
 ### Personal Stuffs:
-- 🔭 I'm currently building something amazing at **OZ Lifestyle Pty LTD**  
+- 🔭 I'm currently building something amazing at **PT CODEVISION TEKNOLOGI ADIDAYA**  
 - 🌱 Always pushing boundaries, I'm deep-diving into **Full Stack Engineering**  
 - 💕 Absolutely smitten with **NestJS** and **Flutter** these days!  
 - ⚡ When I'm not coding, you'll find me enjoying **Music** and a good cup of **Coffee**
