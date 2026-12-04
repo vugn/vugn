@@ -90,12 +90,12 @@
 ## :star_and_crescent: Ayah of the Day
 
 <!-- AYAHADAY:START -->
-<sub>_The Spoils of War_</sub><br>
-**Surah Al-Anfal** (8: 11)
+<sub>_The Heights_</sub><br>
+**Surah Al-A'raf** (7: 190)
 
-> ˹Remember˺ when He caused drowsiness to overcome you, giving you serenity. And He sent down rain from the sky to purify you, free you from Satan’s whispers, strengthen your hearts, and make ˹your˺ steps firm.
+> But when He granted their descendants good offspring, they associated false gods in what He has given them. Exalted is Allah above what they associate ˹with Him˺!
 
-— Jumada al-Akhirah 22, 1448H
+— Jumada al-Akhirah 24, 1448H
 <!-- AYAHADAY:END -->
 
 ## Connect with me
