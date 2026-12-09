@@ -90,12 +90,12 @@
 ## :star_and_crescent: Ayah of the Day
 
 <!-- AYAHADAY:START -->
-<sub>_The Smoke_</sub><br>
-**Surah Ad-Dukhan** (44: 2)
+<sub>_The Cave_</sub><br>
+**Surah Al-Kahf** (18: 13)
 
-> By the clear Book!
+> We relate to you ˹O Prophet˺ their story in truth. They were youths who truly believed in their Lord, and We increased them in guidance.
 
-— Jumada al-Akhirah 28, 1448H
+— Jumada al-Akhirah 29, 1448H
 <!-- AYAHADAY:END -->
 
 ## Connect with me
