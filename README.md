@@ -90,12 +90,12 @@
 ## :star_and_crescent: Ayah of the Day
 
 <!-- AYAHADAY:START -->
-<sub>_The Clot_</sub><br>
-**Surah Al-'Alaq** (96: 14)
+<sub>_The Star_</sub><br>
+**Surah An-Najm** (53: 5)
 
-> Does he not know that Allah sees ˹all˺?
+> He has been taught by one ˹angel˺ of mighty power
 
-— Rajab 1, 1448H
+— Rajab 2, 1448H
 <!-- AYAHADAY:END -->
 
 ## Connect with me
