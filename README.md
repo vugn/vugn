@@ -90,12 +90,12 @@
 ## :star_and_crescent: Ayah of the Day
 
 <!-- AYAHADAY:START -->
-<sub>_The Prostration_</sub><br>
-**Surah As-Sajdah** (32: 7)
+<sub>_The Mount_</sub><br>
+**Surah At-Tur** (52: 46)
 
-> Who has perfected everything He created. And He originated the creation of humankind from clay.
+> the Day their scheming will be of no benefit to them whatsoever, nor will they be helped.
 
-— Rajab 3, 1448H
+— Rajab 4, 1448H
 <!-- AYAHADAY:END -->
 
 ## Connect with me
